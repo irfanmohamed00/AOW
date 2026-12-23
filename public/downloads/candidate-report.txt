@@ -1,0 +1,15 @@
+SKILLKWIZZ - CANDIDATE ASSESSMENT REPORT
+
+Candidate Name: K. Pradeep Kishor
+Company: SkillKwizz
+
+Skills:
+C#
+Java
+SQL
+
+Percentile Score: 85
+Location: Bangalore
+
+Assessment Status: Completed
+Result: Passed
